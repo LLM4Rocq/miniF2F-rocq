@@ -1,13 +1,14 @@
-Require Import Reals.
-Require Import Coquelicot.Coquelicot.
-
-Open Scope C_scope.
+From mathcomp Require Import boot order ssralg ssrnum numfield divalg algC ring_tactic.
+Import Order.TTheory.
+Import orderedzmod.Num numdomain.Num.
+Import Num.Theory.
+Import GRing.Theory.
+Open Scope ring_scope.
 
 Theorem amc12b_2021_p18 :
-  forall z : C,
-  12 * (Cmod z)² = 
-    2 * (Cmod (z + 2))² + 
-    (Cmod (z * z + 1))² + 31 ->
+  forall z : algC,
+  12 * `|z| ^+ 2 =
+    2 * `|z + 2| ^+ 2 +
+    `|z * z + 1| ^+ 2 + 31 ->
   z + 6 / z = -2.
-
 Proof.

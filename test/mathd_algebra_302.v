@@ -1,9 +1,8 @@
-Require Import Reals.
-Require Import Coquelicot.Coquelicot.
-
-Open Scope C_scope.
+From mathcomp Require Import ssreflect ssrfun ssrbool ssrnat eqtype seq ssralg ssrnum numfield divalg algC ring_tactic field_tactic.
+Import Num.Theory.
+Import GRing.
+Open Scope ring_scope.
 
 Theorem mathd_algebra_302 :
-  (Ci / 2)^2 = - (1 / 4).
-
+  (('i : algC) / 2) ^+ 2 = - (1 / 4).
 Proof.
