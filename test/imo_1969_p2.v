@@ -1,10 +1,11 @@
 Require Import Reals.
-Require Import Coquelicot.Coquelicot.
 Require Import Rdefinitions.
 Require Import Rbasic_fun.
 From Coq Require Import Reals.
 From Coq Require Import Lia.
 From Coq Require Import Lra.
+
+Open Scope R_scope.
 
 Theorem imo_1969_p2 :
   forall (m n : R) (k : nat) (a : nat -> R) (y : R -> R),

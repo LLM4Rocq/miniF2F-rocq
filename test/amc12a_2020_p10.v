@@ -1,5 +1,4 @@
 Require Import Reals.
-Require Import Coquelicot.Coquelicot.
 Require Import ZArith.
 Require Import List.
 Require Import Nat.

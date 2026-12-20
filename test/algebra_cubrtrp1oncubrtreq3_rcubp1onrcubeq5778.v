@@ -1,5 +1,4 @@
 Require Import Reals.
-Require Import Coquelicot.Coquelicot.
 
 Open Scope R_scope.
 
