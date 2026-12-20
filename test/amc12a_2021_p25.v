@@ -18,6 +18,7 @@ Definition sum_digits n := fueled_sum_digits (S n) n.
 
 Theorem amc12a_2021_p25 :
   forall (N : nat) (f : nat -> R),
+  (0 < N)%nat ->
   (forall n, (0 < n)%nat ->
     f n = INR (length (divisors n)) / Rpower (INR n) (1 / 3)) ->
   (forall n, n <> N -> f n < f N) ->
