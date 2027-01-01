@@ -2,7 +2,10 @@ Require Import Coq.Arith.Arith.
 Require Import Coq.Lists.List.
 Import ListNotations.
 
-Theorem mathd_numbertheory_35 : 
-  (1 + 2 + 7 + 14) = 24. 
+Definition divisors (n : nat) : list nat :=
+  filter (fun d => n mod d =? 0) (seq 1 n).
+
+Theorem mathd_numbertheory_35 :
+  list_sum (divisors (Nat.sqrt 196)) = 24.
 Proof.
 Admitted.

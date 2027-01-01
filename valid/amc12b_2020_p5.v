@@ -6,8 +6,8 @@ Theorem amc12b_2020_p5 :
   bp = bw + bl ->
   3* aw = 2 * ap ->
   8* bw = 5 * bp ->
-  aw = 7+bw ->
-  al = 7+bl ->
+  bw = 7+aw ->
+  bl = 7+al ->
   ap = 42.
 Proof.
 Admitted.
