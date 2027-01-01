@@ -7,6 +7,6 @@ Definition irrational (x : R) :=
 
 Theorem algebra_others_exirrpowirrrat :
   exists a b : R, 
-    irrational a /\ irrational b /\ ~ irrational (Rpower a b).
+    (0 < a)%R /\ irrational a /\ irrational b /\ ~ irrational (Rpower a b).
 
 Proof.

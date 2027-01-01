@@ -33,6 +33,6 @@ Theorem imo_1966_p5':
   (Rabs (a 4%nat - a 1%nat) * x 1%nat + Rabs (a 4%nat - a 2%nat) * x 2%nat + Rabs (a 4%nat - a 3%nat) * x 3%nat = INR 1) ->
   (1<= m <= 4 )%nat -> (1<= n <= 4)%nat -> (forall i : nat, a m >= a i) ->
   (forall i, a n <= a i) ->
-  (x m = 1/ (a m - a n)) /\ (x n = x m) /\ (forall i : nat , (i<=4)%nat -> i <> m -> i <> n -> x i = R0).
+  (x m = 1/ (a m - a n)) /\ (x n = x m) /\ (forall i : nat , (1<= i <=4)%nat -> i <> m -> i <> n -> x i = R0).
 Proof.
 Admitted.
